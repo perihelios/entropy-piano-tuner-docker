@@ -1,0 +1,6 @@
+# Temporary files
+*~
+*.swp
+
+# local files
+*.pro.user

@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Tp3LogView.qml</file>
+        <file>Tp3CurrentLogView.qml</file>
+        <file>Tp3PreviousLogView.qml</file>
+        <file>Tp3CustomLogView.qml</file>
+    </qresource>
+</RCC>
