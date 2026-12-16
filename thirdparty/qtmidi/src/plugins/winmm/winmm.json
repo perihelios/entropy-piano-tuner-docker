@@ -1,0 +1,4 @@
+{
+    "Keys": ["winmm"],
+    "DeviceWatcher": true
+}

@@ -1,0 +1,43 @@
+include($QT_INSTALL_DOCS/global/qt-module-defaults.qdocconf)
+
+project                 = QtMidi
+description             = Qt Midi Documentation
+version                 = $QT_VERSION
+
+# The following parameters are for creating a qhp file, the qhelpgenerator
+# program can convert the qhp file into a qch file which can be opened in
+# Qt Assistant and/or Qt Creator.
+
+# Defines the name of the project. You cannot use operators (+, =, -) in
+# the name. Properties for this project are set using a qhp.<projectname>.property
+# format.
+qhp.projects = QtMidi
+qhp.QtMidi.file = qtmidi.qhp
+qhp.QtMidi.namespace = org.qt-project.qtmidi.$QT_VERSION_TAG
+qhp.QtMidi.indexTitle = Qt Midi
+qhp.QtMidi.virtualFolder  = qtmidi
+
+# For listing child nodes in Qt Creator or Assistant.
+qhp.QtMidi.subprojects = classes examples
+
+qhp.QtMidi.subprojects.classes.title = Qt Midi Classes and Namespaces
+qhp.QtMidi.subprojects.classes.indexTitle = Qt Midi C++ Classes
+qhp.QtMidi.subprojects.classes.selectors = module:QtMidi
+qhp.QtMidi.subprojects.classes.sortPages = true
+
+qhp.QtMidi.subprojects.examples.title = Examples
+qhp.QtMidi.subprojects.examples.indexTitle = Qt Midi Examples
+qhp.QtMidi.subprojects.examples.selectors = doc:example
+qhp.QtMidi.subprojects.examples.sortPages = true
+
+exampledirs += ../../../examples \
+               snippets
+
+headerdirs += ../..
+
+sourcedirs += ../..
+
+depends                 += qtcore qtdoc
+
+navigation.landingpage = "Qt Midi"
+navigation.cppclassespage = "Qt Midi C++ Classes"

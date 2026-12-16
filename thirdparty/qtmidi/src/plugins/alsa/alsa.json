@@ -1,0 +1,4 @@
+{
+    "Services": ["alsa"],
+    "DeviceWatcher": true
+}
